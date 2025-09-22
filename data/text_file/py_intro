@@ -1,0 +1,31 @@
+Python is a high-level, interpreted, general-purpose programming language created by Guido van Rossum and first released in 1991. It emphasizes readability, simplicity, and ease of use, making it a popular choice for beginners and professionals alike.
+
+Key Features of Python
+
+Easy to Learn and Read – Python uses a clean and simple syntax similar to English.
+
+Interpreted Language – Python code runs line by line, making debugging easier.
+
+Cross-Platform – Works on Windows, macOS, Linux, etc.
+
+Dynamically Typed – You don’t need to declare variable types explicitly.
+
+Extensive Standard Library – Offers pre-built modules for tasks like file handling, web development, and data analysis.
+
+Open Source – Free to use and has a large community for support.
+
+Versatile – Can be used for web development, data science, AI/ML, automation, scripting, networking, and more.
+
+Python Applications
+
+Web Development: Frameworks like Django and Flask.
+
+Data Science & Analytics: Libraries like Pandas, NumPy, and Matplotlib.
+
+Machine Learning & AI: Libraries like TensorFlow, PyTorch, and Scikit-learn.
+
+Automation & Scripting: Automate repetitive tasks easily.
+
+Game Development: Libraries like Pygame.
+
+Networking & Cybersecurity: Building network tools and penetration testing scripts.
